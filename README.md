@@ -1,8 +1,8 @@
-<h1 align="left">Hi my name is Mohamed Ahmed</h1>
+<h2 align="left">Hi my name is Mohamed Ahmed</h2>
 
 ###
 
-<h2 align="center">Business Intelligence Consultant || Data Management || DWH || SSIS || SSAS || SSRS</h2>
+<h3 align="center">Business Intelligence Consultant || Data Management || DWH || SSIS || SSAS || SSRS</h3>
 
 ###
 
@@ -30,7 +30,7 @@
 
 ###
 
-<div align="center">
+<div align="left">
   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="linkedin logo"  />
   <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="facebook logo"  />
   <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="instagram logo"  />
